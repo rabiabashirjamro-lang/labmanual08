@@ -1,0 +1,13 @@
+PROJECTS
+
+Name: Rabia Bashir Jamro
+Student ID: std_41754
+
+1. Personal Mini Website
+   A simple website made with HTML and CSS. It contains home, about, and contact pages.
+
+2. StudentProject
+   A text-based practice project used to learn Git file tracking, commits, repository history, and synchronization with GitHub.
+
+Lab topic:
+Introduction to Version Control System (Git & GitHub).

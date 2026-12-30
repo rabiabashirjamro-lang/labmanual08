@@ -1,0 +1,15 @@
+SKILLS
+
+Name: Rabia Bashir Jamro
+Student ID: std_41754
+
+Skills being developed:
+- Basic HTML page structure
+- Basic CSS styling
+- Creating and organizing project files
+- Using Git status, add, commit, and log
+- Connecting a repository to GitHub
+- Pushing and pulling project updates
+
+Learning goal:
+To become more confident in managing project versions and collaborating through GitHub.

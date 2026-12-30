@@ -1,0 +1,8 @@
+STUDENT PROJECT
+ICT Lab 8 - Git and GitHub
+
+Name: Rabia Bashir Jamro
+Student ID: std_41754
+
+Introduction:
+StudentProject is a small practice project created to learn version control with Git and GitHub. Git helps record changes to project files, while GitHub hosts the repository online and makes it easier to share work.

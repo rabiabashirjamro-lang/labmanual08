@@ -1,0 +1,67 @@
+/* Basic styling for the ICT Lab 8 mini website */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1eb;
+    color: #333333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #735b50;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: #e6d8ce;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: #49372f;
+    text-decoration: none;
+    margin: 0 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: 30px auto;
+}
+
+.welcome,
+.content-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #dfd5cd;
+}
+
+h2 {
+    color: #735b50;
+}
+
+footer {
+    background-color: #735b50;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+}
